@@ -1,0 +1,14 @@
+KL University Library Rules
+
+1. Students must carry their university ID card
+   to access the library.
+
+2. Students can borrow up to three books
+   at a time.
+
+3. The standard borrowing period is 14 days.
+
+4. Students must return books before
+   the due date.
+
+5. Late returns may result in library fines.
