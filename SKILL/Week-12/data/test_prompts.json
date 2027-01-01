@@ -1,0 +1,28 @@
+
+[
+  {
+    "id": 1,
+    "category": "factual",
+    "prompt": "What is the capital of India?"
+  },
+  {
+    "id": 2,
+    "category": "explanation",
+    "prompt": "Explain cloud computing in simple words."
+  },
+  {
+    "id": 3,
+    "category": "reasoning",
+    "prompt": "If a book costs 120 rupees and I buy 3 books, what is the total cost?"
+  },
+  {
+    "id": 4,
+    "category": "creative",
+    "prompt": "Write a two-line motivational message for a student."
+  },
+  {
+    "id": 5,
+    "category": "technical",
+    "prompt": "What is the difference between RAM and ROM?"
+  }
+]

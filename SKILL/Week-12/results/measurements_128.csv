@@ -1,0 +1,50 @@
+config,temperature,top_p,num_predict,prompt_id,category,duration_seconds,generated_tokens,tokens_per_second,response
+config_A,0.2,0.8,128,1,factual,8.601,9,23.75,The capital of India is New Delhi.
+config_A,0.2,0.8,128,2,explanation,9.109,128,18.78,"Cloud computing is a way to store and access data and applications over the internet. Instead of keeping everything on your computer or device, you can store it on a remote server, which is like a super-powerful computer that's always online.
+
+Think of it like this: imagine you have a big library with millions of books. You can access any book from the library, but you don't have to physically go to the library to read it. You can just ask a librarian, and they'll bring the book to you.
+
+In the same way, with cloud computing, you can access all your data and applications from anywhere, at any time"
+config_A,0.2,0.8,128,3,reasoning,4.924,51,21.09,"If the book costs 120 rupees and you buy 3 books, the total cost would be 3 x 120 rupees.
+
+3 x 120 = 360 rupees
+
+So, the total cost would be 360 rupees."
+config_A,0.2,0.8,128,4,creative,4.069,37,21.12,"Here is a two-line motivational message for a student: ""Believe in yourself and your abilities, and you'll be unstoppable. Keep pushing forward, and you'll achieve greatness."""
+config_A,0.2,0.8,128,5,technical,9.116,128,18.81,"RAM (Random Access Memory) and ROM (Read-Only Memory) are two types of computer memory that serve different purposes.
+
+RAM is a type of computer memory that temporarily stores data and applications while the computer is running. It's called ""random access"" because the computer can access any location in the memory quickly and easily. RAM is volatile, meaning that its contents are lost when the power is turned off. This means that data stored in RAM is lost when the computer is restarted or powered off.
+
+ROM, on the other hand, is a type of non-volatile memory that stores data and programs permanently. It's called ""read-only"
+config_B,0.5,0.9,128,1,factual,2.613,9,23.62,The capital of India is New Delhi.
+config_B,0.5,0.9,128,2,explanation,8.522,128,20.58,"Cloud computing is a way to store and access information online, like a big library that's always available from anywhere. Instead of having to store all your files and data on your own computer, you can store them on the internet, and access them from any device with an internet connection.
+
+Think of it like this: Imagine you have a huge library with millions of books. You can access any book from the library, and it's always up-to-date. Cloud computing is like having access to that library, but instead of books, it's information like documents, pictures, and videos.
+
+When you use cloud computing, you don't need to"
+config_B,0.5,0.9,128,3,reasoning,4.266,39,18.09,"If one book costs 120 rupees and you buy 3 books, the total cost would be 3 x 120 rupees.
+
+3 x 120 = 360 rupees."
+config_B,0.5,0.9,128,4,creative,5.08,48,16.17,"Here is a two-line motivational message for a student: ""Believe in yourself, work hard, and you can achieve great things. Don't give up on your dreams, you are capable of achieving anything you set your mind to."""
+config_B,0.5,0.9,128,5,technical,9.951,128,16.77,"RAM (Random Access Memory) and ROM (Read-Only Memory) are two types of computer memory that serve different purposes.
+
+RAM is a type of computer memory that temporarily stores data and applications while the computer is running. It's like a workspace where the computer can access and use the data it needs immediately. The data in RAM is lost when the computer is turned off, so it's not permanent.
+
+ROM, on the other hand, is a type of computer memory that stores data permanently, even when the computer is turned off. It's like a permanent record of the computer's state, such as the operating system, programs, and"
+config_C,0.8,0.95,128,1,factual,2.794,9,17.97,The capital of India is New Delhi.
+config_C,0.8,0.95,128,2,explanation,9.755,128,17.27,"Cloud computing is a way to store and access data and applications online, rather than on your local computer or laptop. Instead of keeping all your files and data on your own device, you can store them on a remote server, which is like a super-powerful computer that's shared with many other people.
+
+Think of it like a huge library where everyone has a copy of the same book. If you want to read the book, you can take it from the library instead of borrowing it from a friend. This way, you don't have to store the book on your local shelf, and you can access it from anywhere.
+
+In the same"
+config_C,0.8,0.95,128,3,reasoning,4.444,47,20.04,"If a book costs 120 rupees, buying 3 books will cost 3 x 120 rupees. 
+
+3 x 120 = 360 rupees 
+
+So, the total cost will be 360 rupees."
+config_C,0.8,0.95,128,4,creative,4.475,47,20.09,"Here is a two-line motivational message for a student: ""Believe in yourself and your abilities, and you'll be amazed at what you can achieve. Keep pushing forward, stay focused, and you'll reach your full potential."""
+config_C,0.8,0.95,128,5,technical,8.978,128,19.13,"RAM (Random Access Memory) and ROM (Read-Only Memory) are two types of computer storage devices that serve different purposes.
+
+RAM is a type of computer memory that temporarily stores data and applications while a computer is running. It's called ""random access"" because the computer can access the data in a random order, which allows for faster data processing and quicker response times. RAM is volatile, meaning that its contents are lost when the computer is powered off.
+
+ROM, on the other hand, is a type of non-volatile memory that stores data and program instructions permanently. It's called ""read-only"" because the computer can't modify"

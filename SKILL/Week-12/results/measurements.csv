@@ -1,0 +1,114 @@
+config,temperature,top_p,num_predict,prompt_id,category,duration_seconds,generated_tokens,tokens_per_second,response
+config_A,0.2,0.8,256,1,factual,2.797,9,17.99,The capital of India is New Delhi.
+config_A,0.2,0.8,256,2,explanation,15.775,256,19.03,"Cloud computing is a way to store and access data and applications over the internet. Instead of keeping everything on your computer or device, you can store it on a remote server that's accessible from anywhere.
+
+Think of it like this: Imagine you have a big library with millions of books. You can access any book from the library, but you don't have to carry the whole library with you. You can just ask for a specific book, and the librarian will bring it to you.
+
+In cloud computing, instead of a library, you have a virtual ""library"" of data and applications that's stored on remote servers. You can access these virtual libraries from anywhere, using a device with an internet connection.
+
+Here's how it works:
+
+1. You sign up for a cloud service, like Amazon Web Services (AWS) or Microsoft Azure.
+2. You create an account and set up a virtual machine (a computer that runs on the cloud server).
+3. You upload your data and applications to the cloud server.
+4. You can access your data and applications from anywhere, using a device with an internet connection.
+
+The benefits of cloud computing include:
+
+* Scalability: You can easily add or remove resources as needed.
+* Cost-effectiveness: You only pay for what you use"
+config_A,0.2,0.8,256,3,reasoning,4.571,51,20.7,"If one book costs 120 rupees and you buy 3 books, the total cost would be 3 x 120 rupees.
+
+3 x 120 = 360 rupees
+
+So, the total cost would be 360 rupees."
+config_A,0.2,0.8,256,4,creative,4.093,42,21.19,"Here is a two-line motivational message for a student: ""Believe in yourself and your abilities, and you will achieve great things. Stay focused, work hard, and never give up on your dreams."""
+config_A,0.2,0.8,256,5,technical,17.55,256,16.81,"RAM (Random Access Memory) and ROM (Read-Only Memory) are two types of computer memory that serve different purposes.
+
+RAM is a type of computer memory that temporarily stores data and applications while the computer is running. It's called ""random access"" because the computer can access any location in the memory quickly, regardless of the location of the data. RAM is volatile, meaning that its contents are lost when the computer is powered off.
+
+ROM, on the other hand, is a type of non-volatile memory that stores data and programs permanently. It's called ""read-only"" because the computer can only read the contents of the memory, but not write to it. ROM is typically used for storing firmware, which is the software that controls the computer's hardware components, such as the CPU, memory, and input/output devices.
+
+The key differences between RAM and ROM are:
+
+* Volatility: RAM is volatile, while ROM is non-volatile.
+* Access speed: RAM is faster than ROM because it can access any location in the memory quickly.
+* Purpose: RAM is used for temporary storage of data and applications, while ROM is used for permanent storage of data and programs.
+* Power consumption: RAM consumes more power than ROM because it needs to be constantly powered on to"
+config_B,0.5,0.9,256,1,factual,2.743,9,19.18,The capital of India is New Delhi.
+config_B,0.5,0.9,256,2,explanation,16.695,225,15.7,"Imagine you have a huge library with millions of books. Each book represents a piece of data, like a file or a program.
+
+Cloud computing is like having a super-powerful librarian who can access all the books (data) in the library from anywhere, at any time, using a special computer.
+
+When you need to use a book (data), you can ask the librarian to lend it to you for a short time. You can then return it, and the librarian will return it to the library, ready for the next person to use.
+
+In cloud computing, instead of having a huge library with millions of books, you have a virtual library (the cloud) that contains all the data (books) you need. You can access the data from anywhere, using a special computer (your device), and you don't have to worry about storing and managing the data yourself.
+
+The librarian (the cloud provider) manages the data, makes sure it's secure, and provides it to you when you need it. You pay for the data you use, and the librarian doesn't charge you for the time you use it."
+config_B,0.5,0.9,256,3,reasoning,4.704,51,19.81,"If one book costs 120 rupees and you buy 3 books, the total cost would be 3 x 120 rupees.
+
+3 x 120 = 360 rupees
+
+So, the total cost would be 360 rupees."
+config_B,0.5,0.9,256,4,creative,3.984,37,19.7,"Here is a two-line motivational message for a student: ""Believe in yourself and your abilities, and you'll be unstoppable. Keep pushing forward, and you'll achieve greatness."""
+config_B,0.5,0.9,256,5,technical,17.547,256,16.86,"RAM (Random Access Memory) and ROM (Read-Only Memory) are two types of computer memory that serve different purposes.
+
+RAM is a type of computer memory that temporarily stores data and applications while the computer is running. It's called ""random access"" because the computer can access any location in the memory quickly and easily. RAM is used for:
+
+* Running applications and operating systems
+* Storing data temporarily
+* Performing calculations and processing information
+
+ROM, on the other hand, is a type of non-volatile memory that stores data and programs permanently, even when the computer is turned off. It's called ""read-only"" because the data in ROM can't be changed or modified. ROM is used for:
+
+* Permanent storage of software and firmware
+* Preserving data and settings
+* Providing a boot process for the computer
+
+In other words, RAM is like a ""work-in-progress"" memory, where data and applications are constantly being updated and modified. ROM, by contrast, is like a ""final product"" memory, where data and programs are stored in a fixed and permanent state.
+
+Here's a simple analogy to help illustrate the difference:
+
+Think of RAM as a desk where you can write notes and ideas. RAM is like a temporary workspace where you can jot"
+config_C,0.8,0.95,256,1,factual,2.665,9,21.55,The capital of India is New Delhi.
+config_C,0.8,0.95,256,2,explanation,17.574,256,16.78,"Cloud computing is a way to store and access data and applications online, rather than on a local computer or device. Instead of keeping all your files and programs on one device, you can store them in the cloud and access them from anywhere, at any time, as long as you have an internet connection.
+
+Think of it like having a giant, virtual library that's shared with everyone. You can access your files and programs from this library, and you don't have to worry about them taking up space on your device.
+
+Here are some key points to understand about cloud computing:
+
+* You don't need to own a device to use cloud computing.
+* You can access your cloud-based data and applications from anywhere, on any device with an internet connection.
+* You can store a large amount of data in the cloud, and access it quickly and easily.
+* You can use cloud computing for a variety of tasks, such as storing files, running applications, and sharing data with others.
+* Cloud computing is often used for business and personal productivity, but can also be used for personal file storage and entertainment.
+
+For example, you could use cloud computing to:
+
+* Store and access your documents and photos from anywhere
+* Run a website or application on a server in the cloud
+* Access"
+config_C,0.8,0.95,256,3,reasoning,6.871,81,17.13,"To find the total cost, you need to multiply the cost of one book by the number of books you bought.
+
+Cost of one book: 120 rupees
+Number of books: 3
+
+Total cost = Cost of one book x Number of books
+= 120 x 3
+= 360 rupees
+
+So, the total cost of 3 books is 360 rupees."
+config_C,0.8,0.95,256,4,creative,4.877,41,14.98,"You have the power to shape your future, and with determination and hard work, you can achieve anything you set your mind to. Believe in yourself and keep pushing forward, and you'll be unstoppable."
+config_C,0.8,0.95,256,5,technical,19.168,256,15.22,"RAM (Random Access Memory) and ROM (Read-Only Memory) are two types of computer memory used to store data temporarily while a computer is running.
+
+RAM is a type of volatile memory, which means that its contents are lost when the power is turned off. RAM is used to store data that the computer needs to access immediately, such as files, applications, and operating system settings. The more RAM a computer has, the more data it can store, but it also increases the risk of data loss if the computer is powered off or crashes.
+
+ROM, on the other hand, is a type of non-volatile memory, which means that its contents remain even when the power is turned off. ROM is used to store data that the computer should always retain, such as the operating system, firmware, and programs. The data in ROM is read-only and cannot be modified by the computer.
+
+Here are some key differences between RAM and ROM:
+
+1. Volatility: RAM is volatile, while ROM is non-volatile.
+2. Access speed: RAM has faster access times than ROM.
+3. Durability: RAM is more prone to data loss than ROM.
+4. Power consumption: RAM typically consumes more power than ROM.
+5. Reliability: ROM is more reliable than"
